@@ -79,4 +79,4 @@ modules:
     sources:
       - type: git
         url: https://github.com/C-Yassin/AmethystMiner
-        commit: e3af05800dc58467595be0975fbd5fba0699fcbc
+        commit: f9114047c1f7d915a357c799f69b9d3b7ec9fccb
